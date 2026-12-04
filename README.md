@@ -1,16 +1,19 @@
-## Hi there 👋
+# Woohyeop (Mason) Jung
 
-<!--
-**jwh011323/jwh011323** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science student at the National University of Singapore, with a minor in Statistics.
 
-Here are some ideas to get you started:
+## Featured projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**[Negotiation AI](https://github.com/SimplifyNext-2026/Negotiation_AI)**: an AI agent that shortlists rental listings from a plain-English request, then negotiates with 5 brokers in parallel over WhatsApp. I built the natural-language search pipeline, the WhatsApp Cloud API integration and the listing UI.
+*Python · FastAPI · Next.js · Claude API · Docker · AWS*
+
+**[Shopping Clerk](https://github.com/banana-pyjamas/TikTok-TechJam-2026-Question-4)**: a conversational shopping agent that finds the right product in a 50,000-item catalog without an LLM. It scored 7.1× the organizer's baseline at TikTok TechJam 2026. I owned ranking and metrics.
+*Python · SQLite FTS5 · BM25 · statistical testing*
+
+## Tech
+
+Python · Java · TypeScript · SQL · FastAPI · Next.js · Docker · AWS · Git
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/woohyeop-mason-jung/) · jwh011323@gmail.com
